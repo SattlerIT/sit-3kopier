@@ -2,6 +2,14 @@
 
 All notable changes to S-IT-3Kopier, newest first.
 
+## v3.5 — December 2026 · Dark mode and faster NAS runs
+
+- **New:** Dark mode – a tick box under ⚙ switches all windows, including the scheduler, to dark backgrounds and light text. Easier on the eyes during long screen work; layout and buttons stay the same.
+- **Improved:** Runs to NAS and network drives are considerably faster when most files are already at the target – unchanged files are now recognised much more quickly. The copying itself is unchanged.
+- **Fixed:** A profile could not be deleted, and “New” with a name already in use overwrote the existing profile. Deleting now works, and a name already in use brings up a notice.
+- **Fixed:** Text corrections in several languages.
+- Existing profiles, filters and settings remain unchanged.
+
 ## v3.3.2.15 — September 2026 · Eighteen languages and a tidy program directory
 
 - **New:** Twelve more languages – **Croatian, Slovenian, Serbian, Bosnian, Montenegrin, Bulgarian, Macedonian, Albanian, Romanian, Turkish, Polish, and Danish**. The tool now speaks eighteen languages. The program name changes accordingly: 3Kopiraj, 3Copiază, 3Kopyala, 3Kopiuj.

@@ -2,6 +2,14 @@
 
 Alle nennenswerten Änderungen an S-IT-3Kopier, neueste zuerst.
 
+## v3.5 — Dezember 2026 · Dunkle Darstellung und schnellere NAS-Läufe
+
+- **Neu:** Dunkle Darstellung – ein Haken unter ⚙ schaltet alle Fenster auf dunkle Hintergründe und helle Schrift um, einschließlich der Zeitsteuerung. Das schont die Augen bei langer Bildschirmarbeit; Aufbau und Schaltflächen bleiben gleich.
+- **Verbessert:** Läufe auf NAS- und Netzlaufwerke sind deutlich schneller, wenn der größte Teil der Dateien schon am Ziel liegt – unveränderte Dateien werden jetzt viel schneller erkannt. Der Kopiervorgang selbst ist unverändert.
+- **Behoben:** Ein Profil ließ sich nicht löschen, und „Neu“ mit einem bereits vergebenen Namen überschrieb das vorhandene Profil. Jetzt wird gelöscht, und bei einem vergebenen Namen erscheint ein Hinweis.
+- **Behoben:** Textkorrekturen in mehreren Sprachen.
+- Bestehende Profile, Filter und Einstellungen bleiben unverändert.
+
 ## v3.3.2.15 — September 2026 · Achtzehn Sprachen und aufgeräumtes Programmverzeichnis
 
 - **Neu:** Zwölf weitere Sprachen – **Kroatisch, Slowenisch, Serbisch, Bosnisch, Montenegrinisch, Bulgarisch, Mazedonisch, Albanisch, Rumänisch, Türkisch, Polnisch und Dänisch**. Damit spricht das Tool achtzehn Sprachen. Der Programmname wechselt mit: 3Kopiraj, 3Copiază, 3Kopyala, 3Kopiuj.
