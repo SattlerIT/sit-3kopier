@@ -53,14 +53,17 @@ moved by hand.
 
 ➡️ **[Download the current version](https://github.com/SattlerIT/sit-3kopier/releases)**
 
-Unpack the ZIP — no installer required. Runs straight from the folder or from a USB stick.
-A setup version is available as well if you prefer an entry in the Windows program list.
+Unpack the ZIP and start the setup. In the setup you choose whether 3Copy is installed on the hard drive (with an entry in the Windows program list and an uninstaller) or set up as a portable version, for example on a USB stick.
+
+🔐 **SHA-256** of `sit-3kopier_latest.zip` (version 3.5.1):
+`aa7808a2be864c8f77e781b1665644d3d4d721234c039fc06135da2311eac437`
+To check: open PowerShell in the download folder and enter `Get-FileHash .\sit-3kopier_latest.zip` — the value shown must match.
 
 ## System requirements
 
 - Windows 10 / Windows 11 (64-bit)
-- No administrator rights required
-- No installation — unpack the ZIP and start
+- Setup: administrator rights · Program: no administrator rights required
+- Installation via the setup — on the hard drive or as a portable version
 
 ## More information
 

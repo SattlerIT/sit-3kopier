@@ -371,12 +371,12 @@
       <h1>Das universelle Kopiertool<br>&ndash; Beliebig viele Ziele in 3er-Paketen, vollautomatisch nach Zeitplan</h1>
       <p>S-IT-3Kopier kopiert oder verschiebt Dateien in bis zu drei unabhängigen Quelle-Ziel-Paaren gleichzeitig – ideal für NAS-Laufwerke, USB-Sticks und Cloud-Verzeichnisse (z. B. pCloud). Mit Profilen, Fortschrittsanzeige und ausführlichem Protokoll. Beliebig viele Profile lassen sich zusätzlich automatisch nach Zeitplan im Hintergrund ausführen – einmal eingerichtet, läuft die Sicherung von allein.</p>
       <div class="btn-row-download">
-        <a href="https://github.com/SattlerIT/sit-3kopier/releases/download/v3.5/sit-3kopier_latest.zip" class="btn-download">⬇ Download v3.5</a>
+        <a href="https://github.com/SattlerIT/sit-3kopier/releases/latest/download/sit-3kopier_latest.zip" class="btn-download">⬇ Download v3.5.1</a>
       </div>
       <div style="margin-top:16px;">
         <a href="https://github.com/SattlerIT/sit-3kopier/releases" class="btn-secondary" style="margin-left:0;">Alle Versionen</a>
       </div>
-      <span class="btn-hint">Version 3.5 · Das Setup installiert 3Kopier auf der Festplatte – mit Eintrag in der Windows-Programmliste und Deinstaller – oder richtet es portabel ein, z. B. auf einem USB-Stick</span>
+      <span class="btn-hint">Version 3.5.1 · Das Setup installiert 3Kopier auf der Festplatte – mit Eintrag in der Windows-Programmliste und Deinstaller – oder richtet es portabel ein, z. B. auf einem USB-Stick</span>
     </div>
     <div class="hero-screenshot">
       <img src="screenshot-3kopier.png" alt="S-IT-3Kopier Hauptfenster">
@@ -570,7 +570,7 @@
 
   <div class="info-box">
     <strong>Prüfsumme (SHA-256)</strong> der Datei sit-3kopier_latest.zip:<br>
-    <code style="word-break:break-all">2cedd171e91b62a0dd13b2a6a22b4de215fb7348a3f60efe1516a895766c6d4d</code><br>
+    <code style="word-break:break-all">aa7808a2be864c8f77e781b1665644d3d4d721234c039fc06135da2311eac437</code><br>
     So prüfen Sie den Download: PowerShell im Download-Ordner öffnen und <code>Get-FileHash .\sit-3kopier_latest.zip</code> eingeben.
     Der angezeigte Wert muss mit dem obigen übereinstimmen; Groß- und Kleinschreibung spielt dabei keine Rolle.
   </div>
@@ -606,12 +606,14 @@
   <div class="section-title">📋 Changelog</div>
   <div class="changelog">
     <div class="changelog-entry">
-      <div class="changelog-version">v3.5 <span>Dezember 2026 · Dunkle Darstellung und schnellere NAS-Läufe</span></div>
+      <div class="changelog-version">v3.5.1 <span>Dezember 2026 · Sicheres Verschieben</span></div>
       <ul>
-        <li>Neu: dunkle Darstellung – ein Haken unter ⚙ schaltet alle Fenster auf dunkle Hintergründe und helle Schrift um, einschließlich der Zeitsteuerung. Aufbau und Schaltflächen bleiben gleich</li>
-        <li>Verbessert: Läufe auf NAS- und Netzlaufwerke sind deutlich schneller, wenn der größte Teil der Dateien schon am Ziel liegt – unveränderte Dateien werden jetzt viel schneller erkannt</li>
-        <li>Behoben: Ein Profil ließ sich nicht löschen, und „Neu“ mit einem bereits vergebenen Namen überschrieb das vorhandene Profil. Jetzt wird gelöscht, und bei einem vergebenen Namen erscheint ein Hinweis</li>
-        <li>Behoben: Textkorrekturen in mehreren Sprachen</li>
+        <li>Empfohlenes Update für alle, die „Verschieben“ verwenden</li>
+        <li>Behoben: Beim Verschieben wird eine Quelldatei nur noch gelöscht, wenn sie vollständig im Ziel liegt. Liegt dort bereits eine gleichnamige Datei mit anderem Inhalt, die nicht überschrieben wird, bleibt die Quelldatei erhalten, und das Protokoll nennt den Grund</li>
+        <li>Behoben: Bricht ein Lauf ab, etwa weil der Platz im Ziel nicht reicht, bleibt keine unvollständige Datei im Ziel zurück. Eine vorhandene Zieldatei bleibt dabei unverändert</li>
+        <li>Behoben: Aufträge, bei denen Quelle und Ziel derselbe Ordner sind oder das Ziel innerhalb der Quelle liegt, werden nicht ausgeführt und als Fehler gemeldet</li>
+        <li>Behoben: Gekürzte lange Dateinamen sind jetzt eindeutig</li>
+        <li>Behoben: Ein neuer täglicher oder wöchentlicher Zeitplan startet nicht mehr sofort, wenn die eingestellte Uhrzeit heute schon vorbei ist</li>
         <li>Bestehende Profile, Filter und Einstellungen bleiben unverändert</li>
       </ul>
     </div>

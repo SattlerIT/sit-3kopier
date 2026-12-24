@@ -371,12 +371,12 @@
       <h1>The universal copy tool<br>&ndash; Any number of targets in sets of three, fully automatic on a schedule</h1>
       <p>S-IT-3Copy copies or moves files in up to three independent source/target pairs at the same time – ideal for NAS drives, USB sticks and cloud folders (pCloud, for example). With profiles, a progress display and a detailed log. On top of that, any number of profiles can run automatically on a schedule in the background – set up once, the copying then runs by itself.</p>
       <div class="btn-row-download">
-        <a href="https://github.com/SattlerIT/sit-3kopier/releases/download/v3.5/sit-3kopier_latest.zip" class="btn-download">⬇ Download v3.5</a>
+        <a href="https://github.com/SattlerIT/sit-3kopier/releases/latest/download/sit-3kopier_latest.zip" class="btn-download">⬇ Download v3.5.1</a>
       </div>
       <div style="margin-top:16px;">
         <a href="https://github.com/SattlerIT/sit-3kopier/releases" class="btn-secondary" style="margin-left:0;">All versions</a>
       </div>
-      <span class="btn-hint">Version 3.5 · The setup installs 3Copy on the hard drive – with an entry in the Windows program list and an uninstaller – or sets it up as a portable version, for example on a USB stick</span>
+      <span class="btn-hint">Version 3.5.1 · The setup installs 3Copy on the hard drive – with an entry in the Windows program list and an uninstaller – or sets it up as a portable version, for example on a USB stick</span>
     </div>
     <div class="hero-screenshot">
       <img src="Screenshots_en/screenshot-3copy.png" alt="S-IT-3Copy main window">
@@ -569,7 +569,7 @@
 
   <div class="info-box">
     <strong>Checksum (SHA-256)</strong> of the file sit-3kopier_latest.zip:<br>
-    <code style="word-break:break-all">2cedd171e91b62a0dd13b2a6a22b4de215fb7348a3f60efe1516a895766c6d4d</code><br>
+    <code style="word-break:break-all">aa7808a2be864c8f77e781b1665644d3d4d721234c039fc06135da2311eac437</code><br>
     To check the download: open PowerShell in the download folder and enter <code>Get-FileHash .\sit-3kopier_latest.zip</code>.
     The value shown must match the one above; upper and lower case do not matter.
   </div>
@@ -604,12 +604,14 @@
   <div class="section-title">📋 Changelog</div>
   <div class="changelog">
     <div class="changelog-entry">
-      <div class="changelog-version">v3.5 <span>December 2026 · Dark mode and faster NAS runs</span></div>
+      <div class="changelog-version">v3.5.1 <span>December 2026 · Safe moving</span></div>
       <ul>
-        <li>New: dark mode – a tick box under ⚙ switches all windows, including the scheduler, to dark backgrounds and light text. Layout and buttons stay the same</li>
-        <li>Improved: runs to NAS and network drives are considerably faster when most files are already at the target – unchanged files are now recognised much more quickly</li>
-        <li>Fixed: a profile could not be deleted, and “New” with a name already in use overwrote the existing profile. Deleting now works, and a name already in use brings up a notice</li>
-        <li>Fixed: text corrections in several languages</li>
+        <li>Recommended update for everyone who uses “Move”</li>
+        <li>Fixed: when moving, a source file is now only deleted once it is completely in the target. If the target already contains a file with the same name but different content that is not overwritten, the source file is kept and the log states the reason</li>
+        <li>Fixed: if a run is interrupted, for example because there is not enough space in the target, no incomplete file is left in the target. An existing target file remains unchanged</li>
+        <li>Fixed: jobs in which source and target are the same folder, or in which the target lies inside the source, are not run and are reported as errors</li>
+        <li>Fixed: shortened long file names are now unique</li>
+        <li>Fixed: a new daily or weekly schedule no longer starts immediately if the set time has already passed today</li>
         <li>Existing profiles, filters and settings remain unchanged</li>
       </ul>
     </div>

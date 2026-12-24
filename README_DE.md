@@ -52,14 +52,17 @@ nichts von Hand verschoben werden.
 
 ➡️ **[Aktuelle Version herunterladen](https://github.com/SattlerIT/sit-3kopier/releases)**
 
-ZIP entpacken – kein Installer erforderlich. Läuft direkt aus dem Verzeichnis oder vom USB-Stick.
-Wer einen Eintrag in der Windows-Programmliste möchte, nimmt die Fassung mit Setup.
+ZIP entpacken und das Setup starten. Im Setup wählen Sie, ob 3Kopier auf der Festplatte installiert wird (mit Eintrag in der Windows-Programmliste und Deinstaller) oder portabel eingerichtet wird, etwa auf einem USB-Stick.
+
+🔐 **SHA-256** der Datei `sit-3kopier_latest.zip` (Version 3.5.1):
+`aa7808a2be864c8f77e781b1665644d3d4d721234c039fc06135da2311eac437`
+Prüfen: PowerShell im Download-Ordner öffnen und `Get-FileHash .\sit-3kopier_latest.zip` eingeben – der angezeigte Wert muss übereinstimmen.
 
 ## Systemanforderungen
 
 - Windows 10 / Windows 11 (64-Bit)
-- Keine Administratorrechte erforderlich
-- Keine Installation – ZIP entpacken und starten
+- Setup: Administratorrechte · Programm: keine Administratorrechte erforderlich
+- Installation über das Setup – wahlweise auf der Festplatte oder portabel
 
 ## Weitere Informationen
 
