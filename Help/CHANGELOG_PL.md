@@ -2,6 +2,17 @@
 
 Wszystkie istotne zmiany w S-IT-3Kopier, od najnowszych.
 
+## v3.5.1 — grudzień 2026 · Bezpieczne przenoszenie
+
+Zalecana aktualizacja dla wszystkich, którzy używają funkcji „Przenieś”.
+
+- **Naprawiono:** Podczas przenoszenia plik źródłowy jest usuwany dopiero wtedy, gdy w całości znajduje się w miejscu docelowym. Jeśli w miejscu docelowym istnieje już plik o tej samej nazwie i innej zawartości, który nie jest nadpisywany, plik źródłowy zostaje zachowany, a dziennik podaje przyczynę.
+- **Naprawiono:** Jeśli przebieg zostanie przerwany, np. z powodu braku miejsca w miejscu docelowym, nie pozostaje tam żaden niekompletny plik. Istniejący plik docelowy pozostaje bez zmian.
+- **Naprawiono:** Zadania, w których źródło i cel to ten sam folder lub cel znajduje się wewnątrz źródła, nie są wykonywane i są zgłaszane jako błąd.
+- **Naprawiono:** Skrócone długie nazwy plików są teraz jednoznaczne. Pliki skrócone już przez wcześniejszą wersję zostaną jednorazowo zapisane pod nową nazwą.
+- **Naprawiono:** Nowy dzienny lub tygodniowy harmonogram nie uruchamia się już od razu, jeśli ustawiona godzina dziś już minęła, lecz w wyświetlonym następnym terminie.
+- Istniejące profile, filtry i ustawienia pozostają bez zmian.
+
 ## v3.5 — grudzień 2026 · Tryb ciemny i szybsze kopiowanie na NAS
 
 - **Nowość:** Tryb ciemny – pole w ⚙ przełącza wszystkie okna, także harmonogram, na ciemne tło i jasny tekst. Mniej męczy oczy przy długiej pracy przy ekranie; układ i przyciski pozostają bez zmian.

@@ -2,6 +2,17 @@
 
 Toate modificările importante aduse S-IT-3Kopier, de la cea mai recentă.
 
+## v3.5.1 — decembrie 2026 · Mutare sigură
+
+Actualizare recomandată pentru toți cei care folosesc „Mutare”.
+
+- **Remediat:** La mutare, un fișier sursă este șters doar atunci când se află complet în destinație. Dacă în destinație există deja un fișier cu același nume, dar cu alt conținut, care nu este suprascris, fișierul sursă este păstrat, iar jurnalul indică motivul.
+- **Remediat:** Dacă o rulare se întrerupe, de exemplu din lipsă de spațiu în destinație, nu rămâne niciun fișier incomplet în destinație. Un fișier de destinație existent rămâne neschimbat.
+- **Remediat:** Sarcinile în care sursa și destinația sunt același folder sau în care destinația se află în interiorul sursei nu sunt executate și sunt semnalate ca eroare.
+- **Remediat:** Numele lungi de fișiere scurtate sunt acum unice. Fișierele scurtate deja de o versiune anterioară sunt salvate o singură dată sub noul nume.
+- **Remediat:** O nouă planificare zilnică sau săptămânală nu mai pornește imediat dacă ora setată a trecut deja astăzi, ci la următoarea rulare afișată.
+- Profilurile, filtrele și setările existente rămân neschimbate.
+
 ## v3.5 — decembrie 2026 · Afișare întunecată și copieri mai rapide pe NAS
 
 - **Nou:** Afișare întunecată – o bifă în ⚙ trece toate ferestrele, inclusiv planificatorul, pe fundal întunecat și text deschis. Mai odihnitor pentru ochi la lucrul îndelungat la ecran; aranjarea și butoanele rămân aceleași.

@@ -2,6 +2,17 @@
 
 Toutes les modifications notables apportées à S-IT-3Kopier, les plus récentes en premier.
 
+## v3.5.1 — Décembre 2026 · Déplacement sécurisé
+
+Mise à jour recommandée pour tous ceux qui utilisent « Déplacer ».
+
+- **Corrigé :** Lors d'un déplacement, un fichier source n'est plus supprimé que lorsqu'il se trouve entièrement dans la destination. Si la destination contient déjà un fichier du même nom au contenu différent, qui n'est pas écrasé, le fichier source est conservé et le journal en indique la raison.
+- **Corrigé :** Si une exécution est interrompue, par exemple faute de place dans la destination, aucun fichier incomplet ne reste dans la destination. Un fichier de destination existant reste inchangé.
+- **Corrigé :** Les tâches dont la source et la destination sont le même dossier, ou dont la destination se trouve dans la source, ne sont pas exécutées et sont signalées comme erreurs.
+- **Corrigé :** Les noms de fichiers longs raccourcis sont désormais uniques. Les fichiers déjà raccourcis par une version précédente sont enregistrés une fois sous le nouveau nom.
+- **Corrigé :** Une nouvelle planification quotidienne ou hebdomadaire ne démarre plus immédiatement si l'heure réglée est déjà passée aujourd'hui, mais à la prochaine exécution affichée.
+- Les profils, filtres et réglages existants restent inchangés.
+
 ## v3.5 — Décembre 2026 · Affichage sombre et sauvegardes NAS plus rapides
 
 - **Nouveau :** Affichage sombre – une case sous ⚙ fait passer toutes les fenêtres, y compris le planificateur, en fond sombre et texte clair. Plus reposant pour les yeux lors d’un long travail sur écran ; disposition et boutons restent les mêmes.

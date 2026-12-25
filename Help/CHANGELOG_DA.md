@@ -2,6 +2,17 @@
 
 Alle væsentlige ændringer i S-IT-3Kopier, nyeste først.
 
+## v3.5.1 — december 2026 · Sikker flytning
+
+Anbefalet opdatering for alle, der bruger »Flyt«.
+
+- **Rettet:** Ved flytning slettes en kildefil kun, når den ligger fuldstændigt i destinationen. Findes der allerede en fil med samme navn, men andet indhold, som ikke overskrives, bevares kildefilen, og loggen angiver årsagen.
+- **Rettet:** Afbrydes en kørsel, fx fordi der ikke er plads nok i destinationen, efterlades ingen ufuldstændig fil i destinationen. En eksisterende destinationsfil forbliver uændret.
+- **Rettet:** Job, hvor kilde og destination er den samme mappe, eller hvor destinationen ligger inden i kilden, udføres ikke og meldes som fejl.
+- **Rettet:** Forkortede lange filnavne er nu entydige. Filer, der allerede er forkortet af en tidligere version, gemmes én gang under det nye navn.
+- **Rettet:** En ny daglig eller ugentlig plan starter ikke længere med det samme, hvis det indstillede klokkeslæt allerede er passeret i dag, men på det viste næste tidspunkt.
+- Eksisterende profiler, filtre og indstillinger forbliver uændrede.
+
 ## v3.5 — december 2026 · Mørk visning og hurtigere NAS-kørsler
 
 - **Ny:** Mørk visning – en afkrydsning under ⚙ skifter alle vinduer, også tidsstyringen, til mørk baggrund og lys tekst. Mere skånsomt for øjnene ved langt skærmarbejde; opbygning og knapper forbliver de samme.

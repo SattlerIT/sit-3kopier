@@ -2,6 +2,17 @@
 
 Todos los cambios notables en S-IT-3Kopier, los más recientes primero.
 
+## v3.5.1 — Diciembre 2026 · Mover con seguridad
+
+Actualización recomendada para todos los que usan «Mover».
+
+- **Corregido:** Al mover, un archivo de origen solo se elimina cuando está completo en el destino. Si en el destino ya hay un archivo con el mismo nombre y distinto contenido que no se sobrescribe, el archivo de origen se conserva y el registro indica el motivo.
+- **Corregido:** Si una ejecución se interrumpe, por ejemplo por falta de espacio en el destino, no queda ningún archivo incompleto en el destino. Un archivo de destino existente no se modifica.
+- **Corregido:** Las tareas en las que origen y destino son la misma carpeta, o en las que el destino está dentro del origen, no se ejecutan y se notifican como error.
+- **Corregido:** Los nombres de archivo largos acortados ahora son únicos. Los archivos que ya se acortaron con una versión anterior se guardan una vez con el nuevo nombre.
+- **Corregido:** Una nueva programación diaria o semanal ya no se inicia de inmediato si la hora configurada ya ha pasado hoy, sino en la próxima ejecución indicada.
+- Los perfiles, filtros y ajustes existentes no cambian.
+
 ## v3.5 — Diciembre 2026 · Modo oscuro y copias a NAS más rápidas
 
 - **Nuevo:** Modo oscuro – una casilla en ⚙ cambia todas las ventanas, incluido el programador, a fondos oscuros y texto claro. Más descansado para la vista en trabajos largos ante la pantalla; la disposición y los botones no cambian.

@@ -2,6 +2,17 @@
 
 All notable changes to S-IT-3Kopier, newest first.
 
+## v3.5.1 — December 2026 · Safe moving
+
+Recommended update for everyone who uses “Move”.
+
+- **Fixed:** When moving, a source file is now only deleted once it is completely in the target. If the target already contains a file with the same name but different content that is not overwritten, the source file is kept and the log states the reason.
+- **Fixed:** If a run is interrupted, for example because there is not enough space in the target, no incomplete file is left in the target. An existing target file remains unchanged.
+- **Fixed:** Jobs in which source and target are the same folder, or in which the target lies inside the source, are not run and are reported as errors.
+- **Fixed:** Shortened long file names are now unique. Files that were already shortened by an earlier version are stored once under the new name.
+- **Fixed:** A new daily or weekly schedule no longer starts immediately if the set time has already passed today; it starts at the next run shown.
+- Existing profiles, filters and settings remain unchanged.
+
 ## v3.5 — December 2026 · Dark mode and faster NAS runs
 
 - **New:** Dark mode – a tick box under ⚙ switches all windows, including the scheduler, to dark backgrounds and light text. Easier on the eyes during long screen work; layout and buttons stay the same.
