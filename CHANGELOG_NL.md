@@ -2,6 +2,17 @@
 
 Alle opmerkelijke wijzigingen aan S-IT-3Kopier, nieuwste eerst.
 
+## v3.5.1 — December 2026 · Veilig verplaatsen
+
+Aanbevolen update voor iedereen die „Verplaatsen” gebruikt.
+
+- **Opgelost:** Bij verplaatsen wordt een bronbestand alleen nog verwijderd als het volledig in het doel staat. Staat daar al een bestand met dezelfde naam maar andere inhoud dat niet wordt overschreven, dan blijft het bronbestand behouden en vermeldt het logboek de reden.
+- **Opgelost:** Wordt een taak afgebroken, bijvoorbeeld omdat er te weinig ruimte in het doel is, dan blijft er geen onvolledig bestand in het doel achter. Een bestaand doelbestand blijft daarbij ongewijzigd.
+- **Opgelost:** Opdrachten waarbij bron en doel dezelfde map zijn of het doel binnen de bron ligt, worden niet uitgevoerd en als fout gemeld.
+- **Opgelost:** Ingekorte lange bestandsnamen zijn nu uniek. Bestanden die al met een eerdere versie zijn ingekort, worden daarbij eenmalig onder de nieuwe naam opgeslagen.
+- **Opgelost:** Een nieuw dagelijks of wekelijks schema start niet meer direct als de ingestelde tijd vandaag al voorbij is, maar op het getoonde volgende tijdstip.
+- Bestaande profielen, filters en instellingen blijven ongewijzigd.
+
 ## v3.5 — December 2026 · Donkere weergave en snellere NAS-taken
 
 - **Nieuw:** Donkere weergave – een vinkje onder ⚙ zet alle vensters, ook de planner, op een donkere achtergrond met lichte tekst. Prettiger voor de ogen bij lang beeldschermwerk; indeling en knoppen blijven gelijk.

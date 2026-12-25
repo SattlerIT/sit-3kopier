@@ -2,6 +2,17 @@
 
 Sve značajne promjene u programu S-IT-3Kopier, najnovije promjene prve.
 
+## v3.5.1 — prosinac 2026. · Sigurno premještanje
+
+Preporučeno ažuriranje za sve koji koriste „Premjesti”.
+
+- **Ispravljeno:** Pri premještanju izvorna se datoteka briše tek kada se u cijelosti nalazi u odredištu. Ako u odredištu već postoji datoteka istog naziva s drugačijim sadržajem koja se ne prepisuje, izvorna datoteka ostaje sačuvana, a dnevnik navodi razlog.
+- **Ispravljeno:** Ako se pokretanje prekine, primjerice zbog nedostatka prostora u odredištu, u odredištu ne ostaje nepotpuna datoteka. Postojeća odredišna datoteka ostaje nepromijenjena.
+- **Ispravljeno:** Zadaci u kojima su izvor i odredište ista mapa ili se odredište nalazi unutar izvora ne izvršavaju se i prijavljuju se kao pogreška.
+- **Ispravljeno:** Skraćeni dugi nazivi datoteka sada su jedinstveni. Datoteke koje je skratila neka ranija verzija jednom se spremaju pod novim nazivom.
+- **Ispravljeno:** Novi dnevni ili tjedni raspored više se ne pokreće odmah ako je postavljeno vrijeme danas već prošlo, nego u prikazanom sljedećem terminu.
+- Postojeći profili, filtri i postavke ostaju nepromijenjeni.
+
 ## v3.5 — prosinac 2026. · Tamni prikaz i brži prijenosi na NAS
 
 - **Novo:** Tamni prikaz – kvačica pod ⚙ prebacuje sve prozore, uključujući raspoređivač, na tamnu pozadinu i svijetli tekst. Štedi oči pri dugom radu za zaslonom; raspored i gumbi ostaju isti.

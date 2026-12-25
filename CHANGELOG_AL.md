@@ -2,6 +2,17 @@
 
 Të gjitha ndryshimet e rëndësishme në S-IT-3Kopier, nga më i riu te më i vjetri.
 
+## v3.5.1 — dhjetor 2026 · Zhvendosje e sigurt
+
+Përditësim i rekomanduar për të gjithë ata që përdorin «Zhvendos».
+
+- **Rregulluar:** Gjatë zhvendosjes, skedari burim fshihet vetëm kur ndodhet i plotë në destinacion. Nëse në destinacion ekziston tashmë një skedar me të njëjtin emër, por me përmbajtje tjetër, që nuk mbishkruhet, skedari burim ruhet dhe regjistri tregon arsyen.
+- **Rregulluar:** Nëse një ekzekutim ndërpritet, për shembull sepse nuk ka hapësirë të mjaftueshme në destinacion, në destinacion nuk mbetet asnjë skedar i paplotë. Një skedar ekzistues në destinacion mbetet i pandryshuar.
+- **Rregulluar:** Detyrat në të cilat burimi dhe destinacioni janë e njëjta dosje ose destinacioni ndodhet brenda burimit nuk ekzekutohen dhe raportohen si gabim.
+- **Rregulluar:** Emrat e gjatë të shkurtuar të skedarëve tani janë unikë. Skedarët e shkurtuar tashmë nga një version i mëparshëm ruhen një herë me emrin e ri.
+- **Rregulluar:** Një planifikim i ri ditor ose javor nuk nis më menjëherë nëse ora e caktuar ka kaluar sot, por në ekzekutimin e radhës që shfaqet.
+- Profilet, filtrat dhe cilësimet ekzistuese mbeten të pandryshuara.
+
 ## v3.5 — dhjetor 2026 · Pamje e errët dhe kopjime më të shpejta në NAS
 
 - **E re:** Pamje e errët – një shenjë te ⚙ i kalon të gjitha dritaret, përfshirë planifikuesin, në sfond të errët dhe tekst të çelët. Më e lehtë për sytë gjatë punës së gjatë para ekranit; struktura dhe butonat mbeten të njëjta.

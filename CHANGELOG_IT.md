@@ -2,6 +2,17 @@
 
 Tutte le modifiche significative a S-IT-3Kopier, dalla più recente.
 
+## v3.5.1 — dicembre 2026 · Spostamento sicuro
+
+Aggiornamento consigliato per chi usa «Sposta».
+
+- **Risolto:** Durante lo spostamento, un file di origine viene eliminato solo quando si trova completo nella destinazione. Se nella destinazione c'è già un file con lo stesso nome ma contenuto diverso, che non viene sovrascritto, il file di origine viene mantenuto e il registro ne indica il motivo.
+- **Risolto:** Se un'esecuzione si interrompe, ad esempio per spazio insufficiente nella destinazione, nella destinazione non resta alcun file incompleto. Un file di destinazione esistente resta invariato.
+- **Risolto:** Le attività in cui origine e destinazione sono la stessa cartella, o in cui la destinazione si trova all'interno dell'origine, non vengono eseguite e vengono segnalate come errore.
+- **Risolto:** I nomi di file lunghi abbreviati ora sono univoci. I file già abbreviati da una versione precedente vengono salvati una volta con il nuovo nome.
+- **Risolto:** Una nuova pianificazione giornaliera o settimanale non parte più subito se l'orario impostato oggi è già passato, ma alla prossima esecuzione indicata.
+- Profili, filtri e impostazioni esistenti restano invariati.
+
 ## v3.5 — dicembre 2026 · Modalità scura e copie su NAS più rapide
 
 - **Nuovo:** Modalità scura – una casella in ⚙ porta tutte le finestre, incluso il pianificatore, a sfondi scuri e testo chiaro. Più riposante per gli occhi durante un lungo lavoro al monitor; disposizione e pulsanti restano invariati.

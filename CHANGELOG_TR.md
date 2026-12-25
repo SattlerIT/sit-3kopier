@@ -2,6 +2,17 @@
 
 S-IT-3Kopier'deki tüm önemli değişiklikler, en yeniden eskiye.
 
+## v3.5.1 — Aralık 2026 · Güvenli taşıma
+
+“Taşı” işlevini kullanan herkese önerilen güncelleme.
+
+- **Düzeltildi:** Taşırken kaynak dosya artık yalnızca hedefte eksiksiz olarak bulunduğunda silinir. Hedefte aynı ada sahip, içeriği farklı ve üzerine yazılmayan bir dosya varsa kaynak dosya korunur ve günlük nedenini belirtir.
+- **Düzeltildi:** Bir çalışma, örneğin hedefte yeterli alan olmadığı için yarıda kesilirse hedefte eksik bir dosya kalmaz. Hedefteki mevcut dosya değişmeden kalır.
+- **Düzeltildi:** Kaynak ve hedefin aynı klasör olduğu veya hedefin kaynağın içinde bulunduğu işler yürütülmez ve hata olarak bildirilir.
+- **Düzeltildi:** Kısaltılmış uzun dosya adları artık benzersizdir. Önceki bir sürümle kısaltılmış dosyalar bir kez yeni adla kaydedilir.
+- **Düzeltildi:** Yeni bir günlük veya haftalık zamanlama, ayarlanan saat bugün geçmişse artık hemen başlamaz; gösterilen bir sonraki zamanda başlar.
+- Mevcut profiller, süzgeçler ve ayarlar değişmeden kalır.
+
 ## v3.5 — Aralık 2026 · Koyu görünüm ve daha hızlı NAS çalışmaları
 
 - **Yeni:** Koyu görünüm – ⚙ altındaki bir onay kutusu, zamanlayıcı dahil tüm pencereleri koyu arka plan ve açık renkli yazıya geçirir. Uzun ekran çalışmasında gözleri daha az yorar; düzen ve düğmeler aynı kalır.

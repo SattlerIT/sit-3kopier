@@ -2,6 +2,17 @@
 
 Alle nennenswerten Änderungen an S-IT-3Kopier, neueste zuerst.
 
+## v3.5.1 — Dezember 2026 · Sicheres Verschieben
+
+Empfohlenes Update für alle, die „Verschieben“ verwenden.
+
+- **Behoben:** Beim Verschieben wird eine Quelldatei nur noch gelöscht, wenn sie vollständig im Ziel liegt. Liegt dort bereits eine gleichnamige Datei mit anderem Inhalt, die nicht überschrieben wird, bleibt die Quelldatei erhalten, und das Protokoll nennt den Grund.
+- **Behoben:** Bricht ein Lauf ab, etwa weil der Platz im Ziel nicht reicht, bleibt keine unvollständige Datei im Ziel zurück. Eine vorhandene Zieldatei bleibt dabei unverändert.
+- **Behoben:** Aufträge, bei denen Quelle und Ziel derselbe Ordner sind oder das Ziel innerhalb der Quelle liegt, werden nicht ausgeführt und als Fehler gemeldet.
+- **Behoben:** Gekürzte lange Dateinamen sind jetzt eindeutig. Dateien, die schon mit einer früheren Version gekürzt wurden, werden dabei einmal unter dem neuen Namen abgelegt.
+- **Behoben:** Ein neuer täglicher oder wöchentlicher Zeitplan startet nicht mehr sofort, wenn die eingestellte Uhrzeit heute schon vorbei ist, sondern zum angezeigten nächsten Termin.
+- Bestehende Profile, Filter und Einstellungen bleiben unverändert.
+
 ## v3.5 — Dezember 2026 · Dunkle Darstellung und schnellere NAS-Läufe
 
 - **Neu:** Dunkle Darstellung – ein Haken unter ⚙ schaltet alle Fenster auf dunkle Hintergründe und helle Schrift um, einschließlich der Zeitsteuerung. Das schont die Augen bei langer Bildschirmarbeit; Aufbau und Schaltflächen bleiben gleich.
